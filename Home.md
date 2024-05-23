@@ -1,0 +1,2 @@
+# Welcome to the myC_Kitchen wiki!
+myC-Kitchen is a personal repo where I'm storing all of my CS 130 files. Each lab tackled an individual concept. The course centered around the use of C and C++ languages. All instructional PDFs are stored within their respective files alongside their source files.
